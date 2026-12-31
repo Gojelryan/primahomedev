@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dev Primahome</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-3d-canvas" aria-hidden="true"></canvas>
+
+  <!-- ScrollTrigger Background FX: Light Beams -->
+  <div class="bg-fx-layer" aria-hidden="true">
+    <div class="bg-light-beams">
+      <span class="bg-beam bg-beam--top"></span>
+      <span class="bg-beam bg-beam--bottom"></span>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="header-inner header-inner--centered">
+      <a href="#top" class="brand-logo" aria-label="Primahome Beranda">
+        <img src="assets/logo-primahome.png" alt="Primahome" />
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <h1 class="hero-title" id="hero-title">
+        PRODUCT<br /><span>KNOWLEDGE</span>
+      </h1>
+      <p class="hero-subtitle">Primahome IT Development</p>
+      <div class="hero-actions">
+        <a href="#highlights" class="visit-btn">
+          <span>Explore</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4.5 10h11" />
+            <path d="M10.5 5l5 5-5 5" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Highlights Section (3D Frosted Glass Cards Above Products) -->
+    <section class="highlights-section" id="highlights" aria-label="Keunggulan Platform">
+      <div class="highlights-grid">
+        <div class="highlight-card card-3d">
+          <span class="card-3d-grid" aria-hidden="true"></span>
+          <span class="card-3d-rim" aria-hidden="true"></span>
+          <span class="highlight-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2.5" />
+              <path d="M3 9h18" />
+              <path d="M8 14l2 2-2 2" />
+              <path d="M12.5 18H16" />
+            </svg>
+          </span>
+          <h3 class="highlight-label">Custom Software &amp; Apps</h3>
+          <p class="highlight-desc">Pengembangan aplikasi dan perangkat lunak terintegrasi sesuai kebutuhan operasional bisnis.</p>
+        </div>
+
+        <div class="highlight-card card-3d is-featured">
+          <span class="card-3d-grid" aria-hidden="true"></span>
+          <span class="card-3d-rim" aria-hidden="true"></span>
+          <span class="highlight-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="6" rx="2" />
+              <rect x="3" y="14" width="18" height="6" rx="2" />
+              <circle cx="7" cy="7" r="1" fill="currentColor" />
+              <circle cx="7" cy="17" r="1" fill="currentColor" />
+              <path d="M11 7h6" />
+              <path d="M11 17h6" />
+            </svg>
+          </span>
+          <h3 class="highlight-label">Server &amp; Infrastructure</h3>
+          <p class="highlight-desc">Manajemen server, jaringan, dan infrastruktur TI yang stabil, terpantau 24/7, dan siap berkembang.</p>
+        </div>
+
+        <div class="highlight-card card-3d">
+          <span class="card-3d-grid" aria-hidden="true"></span>
+          <span class="card-3d-rim" aria-hidden="true"></span>
+          <span class="highlight-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l7 3v5c0 4.8-3 8.8-7 10-4-1.2-7-5.2-7-10V6l7-3z" />
+              <path d="M9 12l2 2 4-4" />
+            </svg>
+          </span>
+          <h3 class="highlight-label">Managed IT &amp; Security</h3>
+          <p class="highlight-desc">Pemeliharaan sistem menyeluruh dengan standar keamanan tinggi untuk menjaga keandalan layanan.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Grid Section -->
+    <section class="products-section" id="products" aria-labelledby="products-heading">
+      <div class="section-header">
+        <h2 class="section-title" id="products-heading">Jelajahi <em>Semua Produk</em></h2>
+        <p class="section-subtitle">
+          Pilih produk di bawah ini untuk melihat ringkasan, fitur utama, dan panduan penggunaannya.
+        </p>
+      </div>
+
+      <div class="products-grid">
+        <!-- 1. Pinisi -->
+        <a href="pinisi.html" class="product-card theme-sky" aria-label="Buka halaman Pinisi">
+          <span class="product-icon">
+            <img src="assets/logos/pinisi.svg" alt="Logo Pinisi" />
+          </span>
+          <span class="product-name">pinisi</span>
+          <span class="product-tag">Enterprise Management</span>
+        </a>
+
+        <!-- 2. Primatrack -->
+        <a href="primatrack.html" class="product-card theme-indigo" aria-label="Buka halaman PrimaTrack">
+          <span class="product-icon">
+            <img src="assets/logos/primatrack.svg" alt="Logo PrimaTrack" />
+          </span>
+          <span class="product-name">primatrack</span>
+          <span class="product-tag">Fleet &amp; Vehicle Monitoring</span>
+        </a>
+
+        <!-- 3. Radar -->
+        <a href="radar.html" class="product-card theme-teal" aria-label="Buka halaman RADAR">
+          <span class="product-icon">
+            <img src="assets/logos/radar.svg" alt="Logo RADAR" />
+          </span>
+          <span class="product-name">radar</span>
+          <span class="product-tag">Real-time Analytics</span>
+        </a>
+
+        <!-- 4. PrimAI -->
+        <a href="primai.html" class="product-card theme-violet" aria-label="Buka halaman PRIMAI">
+          <span class="product-icon">
+            <img src="assets/logos/primai.png" alt="Logo PRIMAI" />
+          </span>
+          <span class="product-name">primai</span>
+          <span class="product-tag">AI Helpdesk &amp; Automation</span>
+        </a>
+
+        <!-- 5. Palka -->
+        <a href="palka.html" class="product-card theme-amber" aria-label="Buka halaman Palka">
+          <span class="product-icon">
+            <img src="assets/logos/palka.svg" alt="Logo Palka" />
+          </span>
+          <span class="product-name">palka</span>
+          <span class="product-tag">Logistik &amp; Inventori</span>
+        </a>
+
+        <!-- 6. Hadirki -->
+        <a href="hadirki.html" class="product-card theme-emerald" aria-label="Buka halaman HADIRKI">
+          <span class="product-icon">
+            <img src="assets/logos/hadirki.svg" alt="Logo HADIRKI" />
+          </span>
+          <span class="product-name">hadirki</span>
+          <span class="product-tag">Attendance</span>
+        </a>
+
+        <!-- 7. Infra -->
+        <a href="infra.html" class="product-card theme-slate" aria-label="Buka halaman Infra">
+          <span class="product-icon">
+            <img src="assets/logos/infra.png" alt="Logo Infra" />
+          </span>
+          <span class="product-name">infra</span>
+          <span class="product-tag">Network Infrastructure</span>
+        </a>
+
+        <!-- 8. Purser -->
+        <a href="purser.html" class="product-card theme-rose" aria-label="Buka halaman Purser">
+          <span class="product-icon">
+            <img src="assets/logos/purser.svg" alt="Logo Purser" />
+          </span>
+          <span class="product-name">purser</span>
+          <span class="product-tag">Finance Administration</span>
+        </a>
+
+        <!-- 9. Tiller -->
+        <a href="tiller.html" class="product-card theme-cyan" aria-label="Buka halaman Tiller">
+          <span class="product-icon">
+            <img src="assets/logos/tiller.svg" alt="Logo Tiller" />
+          </span>
+          <span class="product-name">tiller</span>
+          <span class="product-tag">Control &amp; Ops</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Primahome Section -->
+    <section class="primahome-section" id="primahome" aria-labelledby="primahome-title">
+      <div class="primahome-card">
+        <h2 class="primahome-title" id="primahome-title">PRIMAHOME</h2>
+        <p class="primahome-description">
+          <strong>Connecting You With Confidence.</strong> Primahome adalah penyedia layanan internet (ISP) dan solusi teknologi informasi terintegrasi yang mendukung transformasi digital di sektor ritel, bisnis, dan pemerintahan melalui layanan <em>Internet Service</em>, <em>IoT Solution</em>, <em>IT Security</em>, <em>Managed Service</em>, hingga <em>Software Development</em>.
+        </p>
+        <a href="https://primahome.id" target="_blank" rel="noopener noreferrer" class="primahome-action">
+          <span>Kunjungi primahome.id</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 14L14 6" />
+            <path d="M7 6h7v7" />
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Primahome. Product Knowledge Center.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
